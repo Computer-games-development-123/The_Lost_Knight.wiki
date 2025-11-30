@@ -1,3 +1,5 @@
+<div dir="rtl"
+
 # The Lost Knight – רכיבים רשמיים (Formal Elements)
 
 ## 1. קהל יעד (Audience)

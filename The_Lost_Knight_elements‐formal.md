@@ -1,4 +1,4 @@
-<div dir="rtl"
+<div dir="rtl">
 
 # The Lost Knight – רכיבים רשמיים (Formal Elements)
 
@@ -135,3 +135,4 @@
     - שם השחקן.
     - זמן.
     - סוג הסיום (Ending).
+</div>
